@@ -1,0 +1,15 @@
+# InsightFace Office Identification System — Dependencies
+
+# Core
+insightface>=0.7.3
+onnxruntime-gpu>=1.16.0   # GPU inference (CUDA)
+# onnxruntime>=1.16.0     # ← use this instead if no GPU
+
+opencv-python>=4.8.0
+numpy<2                   # insightface requires numpy 1.x
+
+# InsightFace internals
+albumentations
+Pillow
+scikit-learn
+tqdm
